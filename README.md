@@ -1,7 +1,10 @@
+
+
 # selenium_JinDong
 基于selenium的京东定时自动抢购程序
   本程序是针对于瞬间提交购物车所有商品的代码。
   不定期更新
+  使用说明：先运行 getCookie() 保存 cookie，再运行 schedule_run() 启动定时抢购。
   
   tips预告：最近还在学习opencv和人工智能图形识别方面的知识，
   正在开发一个文档扫描结合神经网络训练手写识别，xlrd等工具进行的Excel手写文档表格的识别和自动录入工具。
